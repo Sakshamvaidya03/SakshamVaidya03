@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Saksham Vaidya 👋
 
-<!--
-**Sakshamvaidya03/SakshamVaidya03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Generative AI Enthusiast | B.Tech CS '25**
 
-Here are some ideas to get you started:
+📍 Nagpur, India  ·  📧 sakshamvaidya9898@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I'm a Computer Science graduate with hands-on experience in **Data Analysis** and **Generative AI**. I enjoy turning raw data into clear insights through dashboards, visualisations, and SQL analysis.
+
+### 🛠 Tools & Skills
+- **BI & Visualisation:** Power BI · Tableau · Advanced Excel
+- **Programming:** Python (Pandas, NumPy, Matplotlib) · SQL · MySQL · PostgreSQL
+- **AI/ML:** LLM Evaluation · Prompt Engineering · RLHF · Data Annotation · NLP
+
+### 📂 Featured Projects
+| Project | Tools | Description |
+|---|---|---|
+| [Bank Analytics Dashboard](#) | Power BI · Excel · DAX | KPI dashboard for loan performance & branch monitoring |
+| [HR Attrition Analysis](#) | Power BI · SQL · Tableau | Analysed churn drivers & built interactive retention dashboard |
+
+### 💼 Experience
+- **Junior GenAI Intern** @ Qualitas Global Services *(Sep–Dec 2025)*
+- **Research Analyst Intern** @ Vigo Technoworld *(Mar–Sep 2025)*
+
+### 📜 Certifications
+- Data Analyst Certification – ARC Technologies
+
+---
+🔍 Open to **Data Analyst** roles · [LinkedIn](https://linkedin.com/in/saksham-vaidya)## Hi there 👋
+
